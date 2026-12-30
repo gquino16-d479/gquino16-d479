@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit Taniti — Prototype</title>
+<meta name="claude:search" content="A clickable prototype of a tourism website for the fictional Pacific island of Taniti. Visitors browse and filter things to do, view activity and lodging details, save items to a trip list, and walk through a sample checkout. Ocean-teal travel site with a responsive mobile menu. A UX design class prototype, similar to a destination or visitor bureau site.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a href="#app" class="skip">Skip to content</a>
+<header class="top">
+ <div class="bar">
+  <a class="logo" href="#/"><i aria-hidden="true"></i>Visit Taniti</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">&#9776; Menu</button>
+  <nav class="main" id="mainNav" aria-label="Main">
+   <ul>
+    <li><a href="#/stay" data-sec="stay">Stay</a></li>
+    <li><a href="#/explore" data-sec="explore">Explore</a></li>
+    <li><a href="#/dine" data-sec="dine">Dine</a></li>
+    <li><a href="#/getting-around" data-sec="getting-around">Getting Around</a></li>
+    <li><a href="#/know" data-sec="know">Know Before You Go</a></li>
+    <li><a href="#/trip" data-sec="trip" class="trip-link">My Trip<span class="count" id="tripCount">0</span></a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<div class="sticky-book" id="stickyBook" aria-hidden="true"></div>
+<footer><div class="bar"><a href="#/know">FAQ</a><a href="#/getting-around">Maps &amp; transit</a><a href="#/know">Accessibility</a></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
